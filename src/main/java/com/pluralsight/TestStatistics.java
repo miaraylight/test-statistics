@@ -2,6 +2,14 @@ package com.pluralsight;
 
 public class TestStatistics {
     public static void main(String[] args) {
+        int[] scores = {22, 44, 55, 66, 77, 88, 99, 10, 38, 78};
+        int sum = 0;
+        for (int score:scores) {
+            sum+=score;
+        }
 
+        float avg = (float) sum/ scores.length;
+
+        System.out.println(avg);
     }
 }
