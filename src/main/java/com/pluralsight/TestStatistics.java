@@ -11,5 +11,14 @@ public class TestStatistics {
         float avg = (float) sum/ scores.length;
 
         System.out.println(avg);
+
+        int highScore = scores[0];
+        for (int i = 0; i < scores.length-1; i++) {
+            if (highScore < scores[i+1]){
+                highScore = scores[i+1];
+            }
+        }
+
+        System.out.println(highScore);
     }
 }
