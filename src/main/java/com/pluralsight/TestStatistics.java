@@ -1,5 +1,7 @@
 package com.pluralsight;
 
+import java.lang.reflect.Array;
+
 public class TestStatistics {
     public static void main(String[] args) {
         int[] scores = {22, 44, 55, 66, 77, 88, 99, 10, 38, 78};
@@ -20,5 +22,15 @@ public class TestStatistics {
         }
 
         System.out.println(highScore);
+
+        int lowScore = scores[0];
+        for (int i = 0; i < scores.length-1; i++) {
+            if (lowScore > scores[i+1]){
+                lowScore = scores[i+1];
+            }
+        }
+
+        System.out.println(lowScore);
+
     }
 }
